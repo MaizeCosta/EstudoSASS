@@ -1,0 +1,8 @@
+@mixin botao($cor: white){
+    padding: 10px;
+    border-radius: 10px;
+    background-color: $cor;
+    border: 1px solid black;
+    font-weight: bold;
+    cursor: pointer;
+}

@@ -1,0 +1,48 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+#principal {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  gap: 20px;
+  background-color: rgba(252, 202, 180, 0.596);
+}
+#principal h1 {
+  color: black;
+}
+#principal p {
+  width: 50%;
+  text-align: justify;
+  font-size: 20px;
+}
+
+.confirmar {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #7aee0d;
+  border: 1px solid black;
+  font-weight: bold;
+  cursor: pointer;
+}
+.confirmar:hover {
+  color: #2c5a00;
+}
+
+.resetar {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: red;
+  border: 1px solid black;
+  font-weight: bold;
+  cursor: pointer;
+}
+.resetar:hover {
+  color: #ad0303;
+}
+
+/*# sourceMappingURL=style.css.map */

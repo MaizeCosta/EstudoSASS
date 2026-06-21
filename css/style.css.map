@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["../sass/_padrao.scss","../sass/style.scss","../sass/_mixins.scss"],"names":[],"mappings":"AAIA;EACI;EACA;EACA;;;ACJJ;EACE;EACA;EACA;EACA;EACA;EACA,kBDTS;;ACUT;EACE,ODVO;;ACYT;EACE;EACA;EACA;;;AAGJ;EClBI;EACA;EACA,kBDiB0B;EChB1B;EACA;EACA;;ADeF;EACE;;;AAGJ;ECxBI;EACA;EACA,kBDuB0B;ECtB1B;EACA;EACA;;ADqBF;EACE","file":"style.css"}

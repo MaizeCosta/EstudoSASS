@@ -1,0 +1,31 @@
+@use 'padrao';
+@use 'mixins';
+
+#principal{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  gap: 20px;
+  background-color: padrao.$corFundo;
+  h1{
+    color: padrao.$corLetra;
+  }
+  p{
+    width: 50%;
+    text-align: justify;
+    font-size: padrao.$tamanhoFonte*2;
+  }
+}
+.confirmar{
+  @include mixins.botao($cor: #7aee0d);
+  &:hover{
+    color: #2c5a00;
+  }
+}
+.resetar{
+  @include mixins.botao($cor: red);
+  &:hover{
+    color: #ad0303;
+  }
+}

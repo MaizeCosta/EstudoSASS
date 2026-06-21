@@ -1,0 +1,121 @@
+O SASS é um pré-processador CSS, escreve o código em SASS e é compilado em CSS puro.
+Sua extensão ".SCSS" (EX: styles.scss). 
+
+Descrito como “CSS com superpoderes”, o SASS adiciona funcionalidades como:
+
+Variáveis: Guarda valores reutilizáveis (como cores).
+Mixins: Cria blocos de código reutilizáveis.
+Aninhamento: Escreve código CSS de maneira mais intuitiva e estruturada.
+Operações matemáticas: Realiza cálculos diretamente no código.
+Funções: Manipula dados de forma dinâmica.
+
+DOCUMENTAÇÂO:
+https://sass-lang.com/guide/
+
+INSTALAÇÂO:
+npm install -g sass (global)
+npm install -D sass (projeto atual)                  (-D = --save-dev)
+npm sass --version 
+
+COMPILAR:
+* Extensão Live Sass Compiler (compila automaticamente o código em arquivos CSS em tempo real)
+* No arquivo Package, dentro de Script => "watch": "sass --watch sass/style.scss:css/style.css"
+(Sass fica observando as alterações e compila automaticamente sempre que salvar o arquivo)
+        Executar: npm run watch
+
+
+//  ANOTAÇÔES //
+.botao{
+  background-color: blue;
+
+  &:houver{  //o & representa o seletor aatual
+    background-color: red;
+  }
+}
+
+
+//  Variáveis //
+$corPrimaria: #333;
+
+body {
+  color: $corPrimaria;
+}
+
+
+//  Aninhamento //
+nav {
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li { display: inline-block; }
+}
+
+
+//  Parciais com Modulos //
+/*Parciais são pequenos arquivos contendo trechos de código que você pode incluir em outros arquivos principais. O "_" avisa o compilador que aquele arquivo é um módulo e não deve ser gerado como um arquivo .css independente */
+
+// _base.scss
+$fonte: Helvetica, sans-serif;
+$corSecundaria: #333;
+
+body {
+  font: 100% $fonte;
+  color: $corSecundaria;
+}
+
+// styles.scss
+@use 'base';          //Impotação
+
+.div {
+  background-color: base.$corSecundaria;
+  color: white;
+}
+
+
+//  Mixins //
+/*funciona como "funções" */
+
+@mixin padrao($cor: red) {
+  background: $cor;
+  color: #fff;
+}
+
+.info {
+  @include padrao;
+}
+.alert {
+  @include padrao($cor: DarkRed);
+}
+.sucesso {
+  @include padrao($cor: DarkGreen);
+}
+
+
+//  Extensão/Herança //
+%men {
+  border: 1px solid #ccc;
+  padding: 10px;
+  color: #333;
+}
+
+.message {
+  @extend %men;
+}
+
+.success {
+  @extend %men;
+  border-color: green;
+}
+
+
+//  Operadores //
+$largura: 100px;
+
+.conteiner{
+  width: $largura*2;
+}
+
+

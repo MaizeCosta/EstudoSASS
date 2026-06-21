@@ -1,0 +1,16 @@
+{
+  "name": "projetosass",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "\"Maize\"",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch": "sass --watch sass/style.scss:css/style.css"
+  },
+  "devDependencies": {
+    "sass": "^1.101.0"
+  }
+}
